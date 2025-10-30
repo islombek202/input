@@ -1,0 +1,111 @@
+.card_data {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.card_wrapper {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.features_bottom {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.pricing_bottom {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.price {
+  display: flex;
+  gap: 7px;
+}
+.b {
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-bottom: 8px;
+  padding-top: 8px;
+  font-size: 13px;
+  border-style: groove;
+  color: white;
+  border-radius: 5px;
+  background-color: rgb(16, 185, 129);
+  border-color: rgb(16, 185, 129);
+}
+i {
+  color: rgb(16, 185, 129);
+  border-color: rgb(16, 185, 129);
+  margin: auto;
+}
+ul {
+  list-style-type: none;
+}
+
+ .features_subtitle{
+  align-items: center;
+  color: rgb(4, 120, 87);
+  background-color: rgb(169, 255, 208);
+  height: 9px;
+  width:65px;
+  padding:10px;padding-bottom: 10px;
+  border-radius: 7px;
+  font-size:15px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;
+}
+.contact_box{
+  display: flex; 
+  gap: 24px;
+  align-items: center;
+}
+.contact_form--container{
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.contact{
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.buttons{
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.button{
+   padding-left: 30px;
+  padding-right: 30px;
+  padding-bottom: 8px;
+  padding-top: 8px;
+  font-size: 13px;
+  border-radius: 5px;
+}
+.workflow{
+  align-items: center;
+}
+.footer_top{
+  display: flex;
+  gap: 600px;
+  align-items: center;
+}
+.streamline{
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+.footer_toph6{
+  align-items: center;
+  padding-left: 35%;
+}
+a{
+  text-decoration: none;
+  color: rgb(71, 65, 65); 
+}
+.link{
+  gap: 24px;
+  align-items: center;
+  margin: 20px;
+}

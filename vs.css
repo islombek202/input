@@ -1,0 +1,26 @@
+h4 {
+  color: cadetblue;
+  background-color: yellow;
+  font-size: 35px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+/* CSS selectorlar */
+/* 1.class selector(.) */
+/* 2.id selector (#)*/
+/* 3.element selector */
+#rasm {
+  border-radius: 20px;
+  border-style: groove;
+  border-color: blue;
+}
+#rasm:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+#yt {
+  font-size: 80px;
+  text-align: center;
+  text-decoration: none;
+  color: red;
+}
